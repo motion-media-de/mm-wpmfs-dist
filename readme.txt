@@ -4,7 +4,7 @@ Tags:              mobile, mobile-first, blocks, editor, gutenberg
 Requires at least: 6.5
 Tested up to:      7.0
 Requires PHP:      7.4
-Stable tag:        0.3.6
+Stable tag:        0.3.7
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -58,6 +58,13 @@ Nein. Es liest Theme-Werte und leitet daraus Komponenten-Tokens ab. Wo das Theme
 Ja. Jedes Plugin der Familie läuft eigenständig. Ist dieses Toolkit aktiv, ordnen sich die Blöcke der anderen Produkte in dieselbe Kategorie ein.
 
 == Changelog ==
+
+= 0.3.7 =
+* Timeline (vertikal): Anordnung „Abwechselnd“ – die Linie steht in der Mitte, die Einträge wechseln links und rechts. Auf Tablet und Desktop wählbar, auf dem Smartphone bleibt es einseitig.
+* Timeline: Position des Datums „Neben der Linie“ – vertikal steht das Datum links der Linie auf Höhe der Überschrift, seitwärts über Markierung und Linie.
+* Timeline (vertikal): Position des Bildes „Neben dem Text“ – das Bild steht links neben Überschrift und Text, sofern die Karte breit genug ist.
+* Editor: Die Geräte-Umschalter sind schlichte Icons direkt neben der Beschriftung, wie bei Spectra und Astra.
+* Bestehende Timelines sehen unverändert aus.
 
 = 0.3.6 =
 * Timeline: Neue Darstellung „Vertikal“ (von oben nach unten), pro Gerät wählbar neben „Seitwärts“. Die bisherige Einstellung „Auf dem Handy untereinander“ wird übernommen.
